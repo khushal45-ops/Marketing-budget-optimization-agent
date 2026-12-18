@@ -9,7 +9,7 @@
 - [x] Configure a read-only GitHub Actions matrix for Python 3.12 without provider credentials or live calls.
 - [x] Check pinned dependencies and published advisory metadata. Keep downloaded packages out of the candidate.
 - [x] Windows and Ubuntu passed on [the implementation baseline](https://github.com/khushal45-ops/Marketing-budget-optimization-agent/actions/runs/50285779214). Verify both jobs again on the exact release commit.
-- [ ] Have a second person reproduce the walkthrough from a clean checkout using only the README.
+- **Waived by the owner for v1.0.0 only.** Second-person reproduction from a clean checkout using only the README was not verified and is not counted as a pass.
 
 ## Rights and privacy
 
@@ -25,4 +25,4 @@
 2. Review staged changes, hidden files, all reachable Git objects and the built source archive. Scan for credentials, binary content, personal paths and restricted material. Check ignored-file behavior and reject symlinks or unexpected paths.
 3. Repeat a clean install, `python -m pip check`, tests, lint, static typing and benchmarks on the exact candidate. Recheck dependency advisories. Resolve high or critical findings. Verify that the two Kite decisions match the [walkthrough](docs/walkthrough.md).
 4. Record the exact candidate commit and archive hash privately. Owner authorization covers this standalone repository only.
-5. Check hosted CI, the remote file list and downloadable archive for the exact candidate. Confirm the walkthrough review above before making the repository public and publishing v1.0.0.
+5. Check hosted CI, the remote file list and downloadable archive for the exact candidate. After these checks pass, make the standalone repository public, verify public access, then publish v1.0.0.
