@@ -63,7 +63,7 @@ The solid planning path works without Groq. The evaluator runs separately on ben
 
 ## Quick start
 
-Use Git and 64-bit Python 3.12. Access to the [private repository](https://github.com/khushal45-ops/Marketing-budget-optimization-agent) is required to clone it. If you already have a checkout, start in its root and skip the first two lines. Only dependency installation needs a package index or local wheels.
+Use Git and 64-bit Python 3.12. Clone the [portfolio repository](https://github.com/khushal45-ops/Marketing-budget-optimization-agent) as shown below. If you already have a checkout, start in its root and skip the first two lines. Only dependency installation needs a package index or local wheels.
 
 ### Windows PowerShell
 
@@ -204,4 +204,4 @@ The benchmark writes local JSON and Markdown summaries under `reports/`. The lan
 
 ## Attribution and licensing
 
-[Source attribution](SOURCES.md) identifies the retained work and external dependencies. No public software license has been granted. Redistribution permission remains unconfirmed. See the [v1.0.0 release checklist](RELEASE_CHECKLIST.md).
+[Source attribution](SOURCES.md) documents the owner's publication authorization and external dependencies. No open-source license is granted. See the [v1.0.0 release checklist](RELEASE_CHECKLIST.md).

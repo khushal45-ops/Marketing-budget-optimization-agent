@@ -1,6 +1,8 @@
 # Source attribution and rights review
 
-This portfolio grew from a private marketing competition project. The owner authorized private storage only. No public license or permission to redistribute is asserted.
+The owner confirms that HackerRank permits public publication of their solution and that they participated individually with no collaborators. The owner authorizes public publication of this standalone portfolio repository only. The original Marketing-Agent repository and its history remain private. This records the owner's confirmation, without independent verification of competition terms.
+
+**Licensing decision.** The owner grants no open-source license or general permission for third-party redistribution. External dependencies retain their own licenses.
 
 ## Numerical components
 
@@ -12,7 +14,7 @@ The private predecessor included three participant-derived files. The release ca
 | optimization/metrics.py | Decimal and rational conversion with quotient and remainder checks and signed threshold comparisons |
 | tests/test_solver.py | New fictional sponsorship, broadcast, print and search inventory cases and numeric boundaries |
 
-The work was Codex-assisted. The earlier implementation was visible in prior development context. This is a fresh implementation, not a certified clean-room process. Compatibility checks used previous behavior as a comparison target. No predecessor files or original Git history should accompany the candidate. Review competition terms, ownership, collaborator and employer obligations before public distribution.
+The work was Codex-assisted. The earlier implementation was visible in prior development context. This is a fresh implementation, not a certified clean-room process. Compatibility checks used previous behavior as a comparison target. No predecessor files or original Git history accompany this repository.
 
 ## Portfolio-specific work
 
