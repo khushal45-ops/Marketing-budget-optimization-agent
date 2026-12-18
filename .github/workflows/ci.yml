@@ -1,0 +1,40 @@
+name: Offline validation
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: "1"
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+      GROQ_API_KEY: ""
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install pinned dependencies
+        run: >-
+          python -m pip install --only-binary=:all: -r requirements.txt ruff==0.14.10 mypy==1.19.1
+      - run: python -m pip check
+      - run: python -m ruff check budget_demo optimization evaluator tests
+      - run: python -m mypy --check-untyped-defs --ignore-missing-imports budget_demo optimization evaluator
+      - name: Reproduce the walkthrough
+        run: python -m budget_demo plan --client kite --as-of 2031-03-08
+      - run: python -m unittest discover -s tests -v
+      - run: python -m evaluator.benchmark
+      - run: python -m evaluator.compare
