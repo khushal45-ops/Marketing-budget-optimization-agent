@@ -63,15 +63,15 @@ The solid planning path works without Groq. The evaluator runs separately on ben
 
 ## Quick start
 
-Use Git and 64-bit Python 3.12. Set the REPO_URL environment variable to the authorized clone URL. If you already have a checkout, start in its root and skip the first two lines. Only dependency installation needs a package index or local wheels.
+Use Git and 64-bit Python 3.12. Access to the [private repository](https://github.com/khushal45-ops/Marketing-budget-optimization-agent) is required to clone it. If you already have a checkout, start in its root and skip the first two lines. Only dependency installation needs a package index or local wheels.
 
 ### Windows PowerShell
 
 Adjust `$python` if you installed Python elsewhere.
 
 ```powershell
-git clone "$env:REPO_URL" Marketing-Agent
-Set-Location Marketing-Agent
+git clone https://github.com/khushal45-ops/Marketing-budget-optimization-agent.git
+Set-Location Marketing-budget-optimization-agent
 $python = "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe"
 & $python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -84,8 +84,8 @@ $python = "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe"
 Use Python 3.12 with the `venv` module installed.
 
 ```bash
-git clone "$REPO_URL" Marketing-Agent
-cd Marketing-Agent
+git clone https://github.com/khushal45-ops/Marketing-budget-optimization-agent.git
+cd Marketing-budget-optimization-agent
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m budget_demo init demo.sqlite
